@@ -1,0 +1,3 @@
+name,email,department,reg_no,cgpa,graduation_year,skills
+Sample Student One,sample.one@example.com,CSE,REG001,8.1,2026,Python;SQL;DSA
+Sample Student Two,sample.two@example.com,ECE,REG002,7.4,2026,C;Embedded;Communication

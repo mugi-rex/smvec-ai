@@ -1,0 +1,3 @@
+company,role,academic_year,department,selected,avg_package,highest_package,skills,stages,eligible_branches
+Example Company A,Software Developer,2024-25,CSE,5,4.2,6.0,Java;SQL;DSA,Aptitude > Technical > HR,"CSE, IT"
+Example Company B,Data Analyst,2024-25,AIDS,3,5.0,7.5,SQL;Excel;Python,Test > Interview,"AIDS, CSE"
