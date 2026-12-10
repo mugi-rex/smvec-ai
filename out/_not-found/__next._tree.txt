@@ -1,4 +1,4 @@
-:HL["/_next/static/chunks/3q0tffpj3qj18.css","style"]
+:HL["/smvec-ai/_next/static/chunks/3q3pm65m3l_4j.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"HM9y-AxRyR9eUU1-OB8g0","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"wiL-QtMzKVZ_Q4NBZzVSi","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
